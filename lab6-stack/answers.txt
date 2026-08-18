@@ -1,0 +1,11 @@
+For a given search, the stack keeps on increasing until the search
+finished, i.e either when the value is found or not found.
+So the stack size is maximum when the search finished and all the
+functions return the result instead of searching further(calling the function again).
+The stack size is directly proportional to the number of times
+the binary-search function is called.
+If the val is not the array the number of recursive calls are highest
+and hence the stack size is highest.
+My stack contains the $ra, and some arguments $ai's which it has to store
+as a caller. My stack also stores the extra 5th argument (because atmost 4 $ai's 
+can be used, we need to use stack for this purpose).

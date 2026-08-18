@@ -1,0 +1,23 @@
+1.
+In the nt Regs section i am able to identify the PC, 32 registers from R0 to R31,
+registers corresponding to t0-t9,s0-s7. In the text tab i am able to recognise the instructions
+and the memory address where they are stored. In the user text segment i am
+able to see machine code and addresses for my instructions.
+I dont understand what FP registers are.
+
+2.
+[00400024] - this is the address found in the user text segment
+
+3.
+li is a pseudo instruction, it is not hardware-supported instruction
+if the immediate value is 16 bit then it is translated into ori instruction
+if it is 32 bit ori cannot b used directly, instead it is translated to  
+2 instructions lui and ori
+
+4.
+machine code - op-code
+
+34080001 - 001101
+34090002 - 001101
+01288020 - 000000
+

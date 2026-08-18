@@ -1,0 +1,8 @@
+1. align is used to allocate memory at multiples of powers of 2.
+   when .align 3 is used , the next directives will be allocted at addresses which
+   are multiples of 8.
+
+2. we need to store and restore correctly in the stack. the registers should be appropriately
+   stored by either the callee or caller.
+   when different .s files follow different convention for caller-callee saved registors
+   there can be problems.
